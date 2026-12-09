@@ -9,27 +9,26 @@
 <meta name="description" content="A table installation that uses light to bring strangers into conversation.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400&display=swap">
+<link rel="stylesheet" href="../style.css">
 </head>
 <body class="p-project">
 <div class="page">
 
   <header class="bar">
-    <a href="index.html">[Y]<sup>&reg;</sup></a>
-    <nav class="nav" aria-label="Main"><a href="index.html">Work</a><a href="about.html">About</a></nav>
-    <a href="Yuval-Zetone-Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+    <a href="../index.html">[Y]<sup>&reg;</sup></a>
+    <nav class="nav" aria-label="Main"><a href="../index.html">Work</a><a href="../about.html">About</a></nav>
+    <a href="../Yuval-Zetone-Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
   </header>
 
-  <section class="head">
-    <div class="meta"><span>[03]</span><span>Stranger Stations</span><span>Tangible interaction</span></div>
-    <p>Stranger Stations transforms shared tables into spaces for face-to-face interaction. By combining physical computing, light, and conversation prompts, the installation encourages strangers to step away from their screens and engage with the people around them.</p>
+  <section class="head intro2 compact">
+    <span>Stranger Stations</span>
+    <p><span class="kind">Tangible interaction</span><br>Stranger Stations transforms shared tables into spaces for face-to-face interaction. By combining physical computing, light, and conversation prompts, the installation encourages strangers to step away from their screens and engage with the people around them.</p>
   </section>
 
   <main class="spreads">
     <article class="spread">
-      <span class="n">01 / 04</span>
-      <img class="media" src="stranger-station.jpg" alt="Stranger Stations installation">
+      <img class="media" src="../images/stranger-station.jpg" alt="Yuval at the Stranger Stations table">
       <div class="words">
         <p class="t">Phones down</p>
         <p>Designed for caf&eacute;s, museums, and campuses, the installation explores how technology can create moments of presence rather than distraction.</p>
@@ -38,52 +37,46 @@
     </article>
 
     <article class="spread">
-      <span class="n">02 / 04</span>
-      <img class="media" src="stranger-table.jpg" alt="Stranger Stations prototype table with hardware detail">
+      <img class="media" src="../images/stranger-table.jpg" alt="Stranger Stations prototype table with hardware detail">
       <div class="words">
         <p class="t">Light as language</p>
-        <p>When a participant places their phone face down, their station lights up, signaling that they are open to interaction. As others join, lines of light form across the table, making the connections between participants visible.</p>
-        <p>The table turns presence into something you can see.</p>
+        <p>When a participant places their phone face down, their station lights up, signaling that they are open to interaction. As others join, lines of light form across the table, making the connections between participants visible. The table turns presence into something you can see.</p>
       </div>
     </article>
 
     <article class="spread">
-      <span class="n">03 / 04</span>
-      <img class="media flat" src="stranger-diagram-full.jpg" alt="Stranger Stations system overview: states, connection logic, rule set, and technology stack">
+      <img class="media flat" src="../images/stranger-system.png" alt="Stranger Stations network states, from individual presence to full connection, and the system flow from phone placed face down to real-time visual feedback">
       <div class="words">
         <p class="t">Prototyping</p>
-        <p>Stranger Stations evolved through iterative prototyping, combining physical computing, lighting, and spatial interaction.</p>
-        <p>We tested different ways to detect phone presence, visualize connections through light, and build the technology into the table so the interaction feels intuitive and immediate.</p>
+        <p>The question behind the prototype was how technology could invite presence instead of competing for attention. It evolved through iteration, combining physical computing, lighting and spatial interaction. We tested different ways to build the technology into the table so the interaction feels intuitive and immediate.</p>
+        <p>Stranger Stations is a hardware project: proximity sensors in the table detect each phone placed face down, and the connection logic and LED paths are programmed in C++.</p>
       </div>
     </article>
 
     <article class="spread">
-      <span class="n">04 / 04</span>
-      <div class="media pair"><img class="" src="stranger-testing-1.jpg" alt="Stranger Stations tested in a social setting"><img class="" src="stranger-testing-2.jpg" alt="Stranger Stations tested in a social setting"></div>
+      <div class="media pair square"><img class="" src="../images/stranger-testing-1.jpg" alt="Stranger Stations tested in a social setting"><img class="" src="../images/stranger-testing-2.jpg" alt="Stranger Stations tested in a social setting"></div>
       <div class="words">
         <p class="t">Testing</p>
         <p>Testing in real social settings showed how participants responded to the table, the light cues, and one another.</p>
         <p>Watching these interactions helped us see which signals felt intuitive, when more guidance was needed, and how the conversation prompts supported engagement.</p>
+        <p class="t out">Outcome</p>
+        <p>Stranger Stations turns an ordinary table into a shared space for connection. By making presence visible through light, and using technology as a quiet facilitator rather than the focus, it creates room for spontaneous, face-to-face conversation.</p>
       </div>
     </article>
   </main>
 
-  <section class="head closing">
-    <div class="meta"><span>Outcome</span></div>
-    <p>Stranger Stations turns an ordinary table into a shared space for connection. By making presence visible through light, and using technology as a quiet facilitator rather than the focus, it creates room for spontaneous, face-to-face conversation.</p>
-  </section>
 
   <nav class="next" aria-label="More work">
-    <a href="index.html">&larr; Back to work</a>
-    <a href="rehand.html"><span class="dim">Next</span>&ensp;[01] ReHand &rarr;</a>
+    <a href="../index.html">&larr; Back to work</a>
+    <a href="sella-jewelry.html"><span class="dim">Next</span>&ensp;Sella Jewelry &rarr;</a>
   </nav>
 
   <footer class="foot">
     <div><span id="date"></span><br>Yuval Zetone<sup>&reg;</sup></div>
     <div id="clock"></div>
-    <div>New York<br><a href="https://www.instagram.com/yzetone_playground/" target="_blank" rel="noopener noreferrer">Instagram</a>&emsp;<a href="https://www.linkedin.com/in/yuval-zetone/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+    <div>New York<br><a href="https://www.instagram.com/yzetone_playground?hvrq=MW5hcHEyOGp6NTd5NA==" target="_blank" rel="noopener noreferrer">Instagram</a>&emsp;<a href="https://www.linkedin.com/in/yuval-zetone/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
   </footer>
 </div>
-<script src="script.js" defer></script>
+<script src="../script.js" defer></script>
 </body>
 </html>
